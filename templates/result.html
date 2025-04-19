@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diagnosis Result</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Diagnosis Result</h2>
+        <p><strong>Condition:</strong> {{ condition }}</p>
+        <p><strong>Summary:</strong> {{ summary }}</p>
+        <p><strong>Suggestion:</strong> {{ suggestion }}</p>
+        <p><strong>Likely Disease(s):</strong> {{ disease }}</p>
+        <img src="{{ image_path }}" alt="X-ray Image" width="300"><br><br>
+        <a href="/">Upload Another</a>
+    </div>
+</body>
+</html>
