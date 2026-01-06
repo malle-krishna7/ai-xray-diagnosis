@@ -24,4 +24,5 @@ def predict():
     return render_template("result.html", condition=condition, summary=summary, suggestion=suggestion, disease=disease, image_path=file_path)
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    # Important: debug=True must be disabled in production to prevent security risks
+    app.run(debug=False)
