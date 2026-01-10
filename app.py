@@ -24,4 +24,6 @@ def predict():
     return render_template("result.html", condition=condition, summary=summary, suggestion=suggestion, disease=disease, image_path=file_path)
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    # SECURITY: Debug mode should be turned off in production to prevent exposing the interactive debugger
+    # and allowing arbitrary code execution.
+    app.run(debug=False)
