@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# HTML files - often used for debugging output
+*.html
+
+# Image files
+*.jpg
+
+# Uploads
+static/uploads/
