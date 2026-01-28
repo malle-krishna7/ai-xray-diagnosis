@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Test files
+test_app.py
+
+# User uploads
+static/uploads/
+
+# Logs
+*.log
