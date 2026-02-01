@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.log
+static/uploads/*
+!static/uploads/bmjcr-2019-November-12-11--F1.large.jpg
+!static/uploads/cancer.jpg
+!static/uploads/x-ray.jpg
+.venv/
+env/
