@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+.env
+.venv
+app_output.log
+*.log
+
+# Uploads directory
+static/uploads/*
+!static/uploads/.gitkeep
