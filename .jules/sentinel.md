@@ -1,0 +1,4 @@
+## 2025-05-15 - [Path Traversal in Flask File Upload]
+**Vulnerability:** The application was directly using the `filename` provided by the client in a POST request to construct a file path for saving uploaded X-ray images. This allowed an attacker to provide a filename like `../../app.py` to overwrite critical application files.
+**Learning:** This is a classic vulnerability in Flask applications. While Flask and Werkzeug provide utilities to handle this, developers often overlook them if they are not specifically focused on security during initial development.
+**Prevention:** Always use `werkzeug.utils.secure_filename` to sanitize user-provided filenames before using them in file path operations. Additionally, implementing file extension validation and limiting upload sizes provides defense-in-depth.
